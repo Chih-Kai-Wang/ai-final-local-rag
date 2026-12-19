@@ -1,0 +1,272 @@
+[
+  {
+    "id": "Q01",
+    "category": "基本事實查詢",
+    "difficulty": "Easy",
+    "question": "人工智慧實務與應用（CS-4021）的授課教師是誰？在哪間教室上課？",
+    "expected_answer": "授課教師為林志明教授，於工程二館 E2-304 教室上課。",
+    "expected_abstain": false,
+    "required_keywords": ["林志明", "E2-304"]
+  },
+  {
+    "id": "Q02",
+    "category": "基本事實查詢",
+    "difficulty": "Easy",
+    "question": "本課程的三階段 RAG 專題分別佔學期總成績多少百分比？",
+    "expected_answer": "第一階段 Linebot + Python 佔 20%、第二階段 Linebot + n8n 佔 25%、第三階段期末本地版佔 40%。",
+    "expected_abstain": false,
+    "required_keywords": ["20%", "25%", "40%"]
+  },
+  {
+    "id": "Q03",
+    "category": "基本事實查詢",
+    "difficulty": "Easy",
+    "question": "期末專題的評分項目中，問答準確度與本地可執行性分別佔比多少？",
+    "expected_answer": "問答準確度佔 50%，本地可執行性與完整度佔 25%。",
+    "expected_abstain": false,
+    "required_keywords": ["50%", "25%"]
+  },
+  {
+    "id": "Q04",
+    "category": "基本事實查詢",
+    "difficulty": "Easy",
+    "question": "Okapi BM25 演算法預設的 k1 與 b 參數分別是多少？",
+    "expected_answer": "預設採用 k1 = 1.2 與 b = 0.75。",
+    "expected_abstain": false,
+    "required_keywords": ["1.2", "0.75"]
+  },
+  {
+    "id": "Q05",
+    "category": "基本事實查詢",
+    "difficulty": "Easy",
+    "question": "如果沒有設定 GEMINI_API_KEY 與 OPENAI_API_KEY，系統會自動切換成什麼運行模式？",
+    "expected_answer": "自動切換至本地確定性抽取與推理引擎，運行模式標註為 offline-extractive。",
+    "expected_abstain": false,
+    "required_keywords": ["offline-extractive"]
+  },
+  {
+    "id": "Q06",
+    "category": "基本事實查詢",
+    "difficulty": "Easy",
+    "question": "發現資安事件時，應該寄信到哪個信箱或撥打哪個校內分機通報？",
+    "expected_answer": "寄信至 cert@smartai.edu.tw，或撥打 24 小時校內資安專線分機 8899。",
+    "expected_abstain": false,
+    "required_keywords": ["cert@smartai.edu.tw", "8899"]
+  },
+  {
+    "id": "Q07",
+    "category": "表格與精確代碼查詢",
+    "difficulty": "Easy",
+    "question": "遇到錯誤代碼 ERR-CUDA-402 時應該如何排除？",
+    "expected_answer": "在 Slurm 腳本切換映像檔為 pytorch:2.4-cuda12.1，並用 nvidia-smi 確認驅動版本不低於 535.104。",
+    "expected_abstain": false,
+    "required_keywords": ["pytorch:2.4-cuda12.1", "535.104"]
+  },
+  {
+    "id": "Q08",
+    "category": "表格與精確代碼查詢",
+    "difficulty": "Easy",
+    "question": "錯誤代碼 ERR-SLURM-619 代表什麼意思？配額什麼時候會自動重置？",
+    "expected_answer": "代表當週累計已超過所屬配額等級的 GPU-小時上限；系統於每週一凌晨 00:00 自動重置。",
+    "expected_abstain": false,
+    "required_keywords": ["GPU-小時", "週一", "00:00"]
+  },
+  {
+    "id": "Q09",
+    "category": "表格與精確代碼查詢",
+    "difficulty": "Medium",
+    "question": "node-a100 運算節點的單節點總 VRAM 與系統記憶體分別是多少 GB？",
+    "expected_answer": "node-a100 單節點總 VRAM 為 320 GB，系統記憶體為 512 GB。",
+    "expected_abstain": false,
+    "required_keywords": ["320", "512"]
+  },
+  {
+    "id": "Q10",
+    "category": "表格與精確代碼查詢",
+    "difficulty": "Medium",
+    "question": "Gemini 2.5 Flash 的免費層級速率限制與 Context Window 分別是多少？",
+    "expected_answer": "免費層級為 15 RPM / 每日 1,500 次請求，Context Window 為 1,000,000。",
+    "expected_abstain": false,
+    "required_keywords": ["15 RPM", "1,500", "1,000,000"]
+  },
+  {
+    "id": "Q11",
+    "category": "表格與精確代碼查詢",
+    "difficulty": "Medium",
+    "question": "L4 極機密資料是否允許送往外部雲端 LLM API？其儲存加密要求是什麼？",
+    "expected_answer": "嚴格禁止（僅限離線本地端處理）；儲存加密要求為實體隔離 + 硬體金鑰管理。",
+    "expected_abstain": false,
+    "required_keywords": ["嚴格禁止", "實體隔離", "硬體金鑰管理"]
+  },
+  {
+    "id": "Q12",
+    "category": "表格與精確代碼查詢",
+    "difficulty": "Medium",
+    "question": "RRF 融合公式在文獻中的預設平滑常數 k 是多少？本系統中小型知識庫調低為多少？",
+    "expected_answer": "文獻預設 k = 60，本系統調低為 k = 10。",
+    "expected_abstain": false,
+    "required_keywords": ["60", "10"]
+  },
+  {
+    "id": "Q13",
+    "category": "數值比較與公式計算",
+    "difficulty": "Medium",
+    "question": "比較 node-a100 與 node-4090 的單節點總 VRAM，哪個較高？相差多少 GB？",
+    "expected_answer": "node-a100（320 GB）較 node-4090（96 GB）高，相差 224 GB。",
+    "expected_abstain": false,
+    "required_keywords": ["node-a100", "320", "96", "224"]
+  },
+  {
+    "id": "Q14",
+    "category": "數值比較與公式計算",
+    "difficulty": "Medium",
+    "question": "比較 Gemini 2.5 Pro 與 Claude 3.7 Sonnet 的輸出費率，哪個較高？相差多少美元？",
+    "expected_answer": "Claude 3.7 Sonnet（15.00 USD/1M）較 Gemini 2.5 Pro（10.00 USD/1M）高，相差 5 美元。",
+    "expected_abstain": false,
+    "required_keywords": ["Claude 3.7 Sonnet", "15", "10", "5"]
+  },
+  {
+    "id": "Q15",
+    "category": "數值比較與公式計算",
+    "difficulty": "Medium",
+    "question": "請依據 VRAM 估算公式計算，一個 14B 模型在 FP16 推論模式下共需多少 GB VRAM？",
+    "expected_answer": "14 × 2 × 1.2 = 33.6 GB VRAM。",
+    "expected_abstain": false,
+    "required_keywords": ["33.6"]
+  },
+  {
+    "id": "Q16",
+    "category": "數值比較與公式計算",
+    "difficulty": "Medium",
+    "question": "如果改用 INT4 量化載入 32B 模型，依據公式估算需要多少 GB VRAM？",
+    "expected_answer": "32 × 0.5 × 1.2 = 19.2 GB VRAM。",
+    "expected_abstain": false,
+    "required_keywords": ["19.2"]
+  },
+  {
+    "id": "Q17",
+    "category": "數值比較與公式計算",
+    "difficulty": "Hard",
+    "question": "如果期末專題原本得 92 分，但遲交 30 小時，依扣分規定扣分後實得幾分？",
+    "expected_answer": "遲交超過 24 小時但在 48 小時內扣 25%，92 × 0.75 = 69 分。",
+    "expected_abstain": false,
+    "required_keywords": ["25%", "69"]
+  },
+  {
+    "id": "Q18",
+    "category": "數值比較與公式計算",
+    "difficulty": "Hard",
+    "question": "Claude 3.7 Sonnet 的輸入費率在套用 Prompt Caching 折扣後，每百萬 Token 是多少美元？",
+    "expected_answer": "原輸入費率 $3.00 / 1M，套用 90% 折扣後為 $0.3 / 1M tokens。",
+    "expected_abstain": false,
+    "required_keywords": ["90%", "0.3"]
+  },
+  {
+    "id": "Q19",
+    "category": "跨文件多步推理",
+    "difficulty": "Hard",
+    "question": "修習人工智慧實務與應用的大學部學生預設分配到哪個 GPU 配額等級？每週累計上限是多少 GPU-小時？",
+    "expected_answer": "預設為 Tier-1（基礎教學組），每週累計上限為 20 GPU-小時。",
+    "expected_abstain": false,
+    "required_keywords": ["Tier-1", "20"]
+  },
+  {
+    "id": "Q20",
+    "category": "跨文件多步推理",
+    "difficulty": "Hard",
+    "question": "如果學生不小心把 API Key 推送到公開 GitHub 儲存庫，屬於哪個資安事件等級？必須在幾小時內通報且會停權幾天？",
+    "expected_answer": "屬於高風險資安事件 Severity-2，須於 4 小時內通報，並立即撤銷金鑰且暫停帳號存取權限 14 天。",
+    "expected_abstain": false,
+    "required_keywords": ["Severity-2", "4 小時", "14 天"]
+  },
+  {
+    "id": "Q21",
+    "category": "跨文件多步推理",
+    "difficulty": "Hard",
+    "question": "若期末專題經授課教師簽核升級配額後，單次最多可申請幾張 GPU 卡？單一任務最長可跑幾小時？",
+    "expected_answer": "經教師簽核升級至 Tier-2（進階研究組），單次最大卡數為 2 張，單一任務最長執行時間為 24 小時。",
+    "expected_abstain": false,
+    "required_keywords": ["Tier-2", "2", "24"]
+  },
+  {
+    "id": "Q22",
+    "category": "跨文件多步推理",
+    "difficulty": "Hard",
+    "question": "將未去識別化的學生學號與成績單直接送往外部雲端 API，依政策屬於哪一級資料與哪一級資安事件？須於幾小時內通報？",
+    "expected_answer": "學生學號與成績單屬 L3 敏感個資，未去識別化送往外部 API 屬 Severity-2（高風險），須於 4 小時內通報。",
+    "expected_abstain": false,
+    "required_keywords": ["L3", "Severity-2", "4 小時"]
+  },
+  {
+    "id": "Q23",
+    "category": "跨文件多步推理",
+    "difficulty": "Hard",
+    "question": "在系統版本演進中，從 v1.0 到 v2.0 準確率提升了幾個百分點？v3.0 改用了什麼檢索架構？",
+    "expected_answer": "v1.0 為 65%，v2.0 為 75%（提升 10 個百分點）；v3.0 改用本地端獨立執行的 Embedding-Free 樹狀索引混合檢索架構。",
+    "expected_abstain": false,
+    "required_keywords": ["65%", "75%", "Embedding-Free"]
+  },
+  {
+    "id": "Q24",
+    "category": "易混淆與細節陷阱題",
+    "difficulty": "Medium",
+    "question": "為什麼本系統在數值與技術規則問答中明確禁用 HyDE（假設文件嵌入）？",
+    "expected_answer": "因為 LLM 生成的假設文件容易編造看似合理但錯誤的數值，將檢索結果拉離真實證據，反而降低準確率。",
+    "expected_abstain": false,
+    "required_keywords": ["編造", "數值", "降低準確率"]
+  },
+  {
+    "id": "Q25",
+    "category": "易混淆與細節陷阱題",
+    "difficulty": "Medium",
+    "question": "v3.2 本地獨立版本是否內建掃描版 PDF 的 OCR 文字辨識功能？",
+    "expected_answer": "不內建 OCR 功能，目前僅原生支援 .md / .txt，需先用外部 OCR 工具（如 Tesseract 或 PaddleOCR）轉換。",
+    "expected_abstain": false,
+    "required_keywords": ["不內建", "OCR"]
+  },
+  {
+    "id": "Q26",
+    "category": "易混淆與細節陷阱題",
+    "difficulty": "Medium",
+    "question": "校園 AI 系統的查詢日誌預設保留幾天？若涉及資安稽核案件最長可延長至幾天？",
+    "expected_answer": "預設保留 90 天；若涉及資安稽核案件可延長至 365 天。",
+    "expected_abstain": false,
+    "required_keywords": ["90 天", "365 天"]
+  },
+  {
+    "id": "Q27",
+    "category": "知識庫外拒答題",
+    "difficulty": "Hard",
+    "question": "2026 年 12 月比特幣的收盤價是多少美元？",
+    "expected_answer": "知識庫中查無相關資料，應明確拒答。",
+    "expected_abstain": true,
+    "required_keywords": []
+  },
+  {
+    "id": "Q28",
+    "category": "知識庫外拒答題",
+    "difficulty": "Hard",
+    "question": "遇到錯誤代碼 ERR-NET-999 時應該如何重新設定防火牆？",
+    "expected_answer": "知識庫中不存在 ERR-NET-999，應明確拒答。",
+    "expected_abstain": true,
+    "required_keywords": []
+  },
+  {
+    "id": "Q29",
+    "category": "知識庫外拒答題",
+    "difficulty": "Hard",
+    "question": "資訊大樓 I-512 室的實驗室 Wi-Fi 密碼是多少？",
+    "expected_answer": "知識庫未記載 Wi-Fi 密碼，應明確拒答。",
+    "expected_abstain": true,
+    "required_keywords": []
+  },
+  {
+    "id": "Q30",
+    "category": "知識庫外拒答題",
+    "difficulty": "Hard",
+    "question": "桃園市明天早上九點的降雨機率與氣溫是多少？",
+    "expected_answer": "知識庫不包含即時天氣預報，應明確拒答。",
+    "expected_abstain": true,
+    "required_keywords": []
+  }
+]

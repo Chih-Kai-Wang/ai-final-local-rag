@@ -1,0 +1,5 @@
+# 本專案核心系統完全採用 Python 3.9+ 標準函式庫實作（零強制外部套件相依）
+# 老師在 local 端無須 pip install 任何龐大框架、無須下載 Embedding 權重、無須啟動向量資料庫即可直接執行。
+#
+# 若需呼叫雲端 LLM API（可選）：
+# 本專案亦使用標準函式庫 urllib.request 直接呼叫 Gemini / OpenAI REST API，同樣不需額外安裝 SDK。
